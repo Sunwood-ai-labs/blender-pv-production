@@ -6,11 +6,12 @@ Clone the [public repository](https://github.com/Sunwood-ai-labs/blender-pv-prod
 
 ## Render the Vanguard preview
 
-Install Blender 4.5.17, use a CUDA GPU, and have FFmpeg with libass and libx264, Python 3.11 or newer, and uv. Get the [pinned Vanguard r00 STL](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES/blob/af5e2a2e5218802a871ff64665b84c5b1ca2a1cd/designs/nni-s02-vanguard/r00/exports/bath_boat_mk2.stl). Replace `4090` with a substring matching your GPU.
+Install Blender 4.5.17, use a CUDA GPU, and have FFmpeg with libass and libx264, Python 3.11 or newer, and uv. The fetch command checks the [pinned Vanguard r00 STL](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES/blob/af5e2a2e5218802a871ff64665b84c5b1ca2a1cd/designs/nni-s02-vanguard/r00/exports/bath_boat_mk2.stl). Replace `4090` with a substring matching your GPU.
 
 ```sh
 uv sync --locked
-blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad /path/to/bath_boat_mk2.stl --out build/run --gpu 4090 --preview
+uv run --locked python pipeline/fetch_cad.py
+blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/assets/bath_boat_mk2.stl --out build/run --gpu 4090 --preview
 ```
 
 Review every shot in `build/run/preview`. After correcting any issues, run the same render command without `--preview`. Use a new output directory after production settings change.

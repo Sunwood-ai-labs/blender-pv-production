@@ -6,11 +6,12 @@
 
 ## バンガードの試写を作る
 
-Blender 4.5.17、CUDA GPU、libassとlibx264が使えるFFmpeg、Python 3.11以上、uvを使います。[版を固定したバンガードr00 STL](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES/blob/af5e2a2e5218802a871ff64665b84c5b1ca2a1cd/designs/nni-s02-vanguard/r00/exports/bath_boat_mk2.stl)を取得し、`4090` は使用するGPU名に合わせます。
+Blender 4.5.17、CUDA GPU、libassとlibx264が使えるFFmpeg、Python 3.11以上、uvを使います。下のコマンドで[版を固定したバンガードr00 STL](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES/blob/af5e2a2e5218802a871ff64665b84c5b1ca2a1cd/designs/nni-s02-vanguard/r00/exports/bath_boat_mk2.stl)を取得し、ハッシュを照合します。`4090` は使用するGPU名に合わせます。
 
 ```sh
 uv sync --locked
-blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad /path/to/bath_boat_mk2.stl --out build/run --gpu 4090 --preview
+uv run --locked python pipeline/fetch_cad.py
+blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/assets/bath_boat_mk2.stl --out build/run --gpu 4090 --preview
 ```
 
 `build/run/preview` の全カットを確認し、問題を直したら `--preview` を外して本番をレンダーします。設定を変更した際は出力先を新しくしてください。
