@@ -13,3 +13,15 @@
 - The packaged audio generator produced the same WAV hash as the original mix. The packaged r06 assembly replayed the 600 archived native frames with the original AAC and wrote an MP4 with the exact same SHA-256 as the delivered r06.
 - The packaged media checker decoded the replayed MP4 and reported 1920×1080, 30 fps, 600 frames, 20 seconds, and no duplicate timestamps. Re-rendering all 600 native frames with the portable STL import was outside this local smoke run.
 - The skill validator passed. The QA tests checked documentation links, soundtrack generation, acceptance of a two-round Dream Loop record and rejection of a baseline-only or mismatched final artifact.
+
+## README sample frames
+
+The stills come from the replayed r06 MP4 whose SHA-256 matches [the delivered video record](examples/vanguard-r06.json). Each was decoded at the listed timestamp and downscaled to 960×540 without cropping before WebP encoding.
+
+| Time | Image | What to inspect |
+| --- | --- | --- |
+| 4.20 s | [Turbine macro](examples/vanguard-r06/turbine-macro.webp) | Inlet and turbine in the 70 mm shot |
+| 7.00 s | [Wire-to-clay wipe](examples/vanguard-r06/wire-to-clay.webp) | Independently rendered clay and wireframe on either side of the wipe |
+| 11.50 s | [Water-level profile](examples/vanguard-r06/water-profile.webp) | Hull at the waterline, reflection, and wake |
+
+See the [case study](docs/case.md) for timing and review results. The stills show individual moments. Motion is checked using the adjacent frames extracted by [the media verifier](pipeline/media.py).
