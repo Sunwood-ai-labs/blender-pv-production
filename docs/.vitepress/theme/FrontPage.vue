@@ -18,7 +18,8 @@ const cuts = [
     <section class="pv-intro" aria-labelledby="pv-title">
       <div>
         <p class="pv-kicker">BLENDER PV PRODUCTION</p>
-        <h1 id="pv-title">{{ ja ? '製品PVを、検証できる制作手順に。' : 'Build a product film you can reproduce.' }}</h1>
+        <h1 v-if="ja" id="pv-title">製品PVをつくる。<br>工程を検証する。</h1>
+        <h1 v-else id="pv-title">Build a product film you can reproduce.</h1>
         <p class="pv-description">{{ ja ? 'Codexメタスキルで元の指示をカットと検証項目に落とし込み、Blenderで試写を作り、FFmpegで完成版まで組み立てます。' : 'Turn a source brief into shots and QA criteria with a Codex skill, render previews in Blender, and assemble the film with FFmpeg.' }}</p>
         <div class="pv-actions">
           <a class="pv-primary" :href="route('guide')">{{ ja ? '試写を作る' : 'Render a preview' }}</a>
