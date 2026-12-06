@@ -26,12 +26,10 @@ Frames from the finished 20-second r06 MP4. Top at **11.50 s**, the water-level 
 
 Give Codex the product, exact CAD revision, reference posts or footage, required tools, and delivery format. `$blender-pv-production` guides the following work using the available tools.
 
-| Stage | What the skill has Codex do | Result |
-| --- | --- | --- |
-| Brief and shot plan | Map each source instruction and approved change to a shot and an acceptance check. Preserve the agreed CAD revision and shot requirements on revisions. | Timed shot plan and [QA inventory](skills/blender-pv-production/assets/qa-inventory.template.json) |
-| Scene, preview, and production | Assign the requested tools to Blender setup, camera, lighting, animation, rendering, edit, and audio. Review representative cuts first. Record where each tool ran or its method was applied. | Preview frames, edited MP4, and per-tool evidence |
-| Dream Loop, when requested | Compare an exported baseline with the references, fix the scene or edit, then inspect the revised export and record the remaining gaps. | [Review and revision record](skills/blender-pv-production/references/dream-loop.md) linked to the final MP4 |
-| Final QA | Inspect every cut and adjacent frames for important motion. Verify the MP4's duration, frame count, and decode, then run the inventory checker against the recorded evidence. | [Release checks and unresolved requirements](skills/blender-pv-production/references/qa-checklist.md) |
+1. **Turn the brief into a shot plan.** Map each source instruction and approved change to a timed shot and an acceptance check. Record them in the [QA inventory](skills/blender-pv-production/assets/qa-inventory.template.json) so a revision preserves the agreed CAD and shot requirements.
+2. **Make the preview and film.** Assign the requested tools to scene setup, camera, lighting, animation, rendering, edit, and audio. Inspect representative frames before the full render. Record where each tool ran or its method was applied, with links to the results.
+3. **Improve in Dream Loop when requested.** Compare the exported baseline with the references, revise the scene or edit, and inspect the new export. Link both reviews and the remaining gaps to the final MP4. [Dream Loop procedure](skills/blender-pv-production/references/dream-loop.md)
+4. **Verify the deliverable.** Inspect every cut and adjacent frames for important motion. Check the MP4's duration, frame count, and decode, then run the inventory checker to identify missing evidence. [Final QA checklist](skills/blender-pv-production/references/qa-checklist.md)
 
 In the original Vanguard production, [five of the nine repositories were used by running their code and four by applying their methods](docs/vanguard.md#原文との整合). The [nine-tool guide](skills/blender-pv-production/references/blender-repositories.md) gives each tool a role and specifies what evidence to keep. Dream Loop reviews went from **5.7 → 5.8 → 6.2**, with an **8.0** target. The `pipeline/` scripts are the runnable Vanguard example for generating a preview and assembling and checking the film.
 

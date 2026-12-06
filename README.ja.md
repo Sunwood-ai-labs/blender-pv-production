@@ -26,12 +26,10 @@
 
 Codexで `$blender-pv-production` を呼び、製品名、使うCADの版、元投稿や参考映像、指定ツールと納品形式を渡します。スキルは各工程で使うツールと確認方法を指示します。
 
-| 工程 | スキルがCodexに指示する作業 | 残るもの |
-| --- | --- | --- |
-| 指示をカットに落とす | 元投稿と承認済みの変更を、カット・秒数・合格条件へ落とす。改版でも合意したCADとカットの条件を引き継ぐ。 | カット表、[QA台帳](skills/blender-pv-production/assets/qa-inventory.template.json) |
-| 試写から本番へ進む | シーン設定、撮影、照明、動き、レンダー、編集・音に指定ツールを割り当てる。代表カットを試写し、ツールの使用箇所や適用した手法を記録する。 | 試写フレーム、編集したMP4、ツールごとの使用根拠 |
-| Dream Loopで改善する | 指定があれば書き出した映像を参照元と比較し、シーンや編集を実際に直す。再出力を見て再評価する。 | 完成MP4と結び付いた[比較・修正・再評価の記録](skills/blender-pv-production/references/dream-loop.md) |
-| 納品前に検証する | 全カットと動作前後の連続フレームを確認し、MP4の長さ・フレーム数・デコード結果と台帳の根拠を照合する。 | [合格した条件、承認した変更、残った課題](skills/blender-pv-production/references/qa-checklist.md) |
+1. **元投稿をカット表に落とす。** 元の指示と承認済みの変更をカット・秒数・合格条件に対応させ、[QA台帳](skills/blender-pv-production/assets/qa-inventory.template.json)に記録します。改版でも、そこで合意したCADの版と演出条件を引き継ぎます。
+2. **試写を見てから本番を作る。** 指定ツールをシーン設定、撮影、照明、動き、レンダー、編集・音に割り当てます。代表カットを試写し、各ツールをどこで動かしたか、どの手法を適用したかを出力と結び付けて残します。
+3. **指定があればDream Loopで改善する。** 最初の出力を参照元と比較し、シーンや編集を直して再出力します。修正前後の評価と残った課題を完成MP4に結び付けます。[Dream Loopの手順](skills/blender-pv-production/references/dream-loop.md)
+4. **完成MP4を検証する。** 全カットと重要な動きの連続フレームを見ます。再生時間、フレーム数、デコード結果を確認し、台帳の検査コマンドで根拠の抜けを調べます。[納品前のQAチェックリスト](skills/blender-pv-production/references/qa-checklist.md)
 
 バンガードの元制作では、[9件のうち5件はコードを実行し、4件は手法を適用](docs/vanguard.md#原文との整合)しました。[9件の使い分け](skills/blender-pv-production/references/blender-repositories.md)に、どの工程で何を使い、何を証拠に残すかを載せています。Dream Loopの評価は **5.7 → 5.8 → 6.2点**で、目標は **8点**でした。`pipeline/` は、バンガードで試写・編集・検証を再実行するためのコードです。
 
