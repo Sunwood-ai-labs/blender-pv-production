@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "project": "制作するPV",
+  "revision": "r01",
+  "required_repositories": {},
+  "repositories": [],
+  "checks": [
+    {
+      "id": "scope",
+      "acceptance": "依頼・版・維持点・指定ツールを照合",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "asset-origin",
+      "acceptance": "元CADと本番資産を照合",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "environment-action",
+      "acceptance": "利用場面と動作を実際の画で確認",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "motion",
+      "acceptance": "カット位置と重要な動作の時間差を確認",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "visual",
+      "acceptance": "全カットの露出、構図、文字、見切れを確認",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "audio",
+      "acceptance": "音声の要件、尺と同期を検証",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "encoding",
+      "acceptance": "FPS、尺、形式と全編デコードを検証",
+      "status": "pending",
+      "evidence": []
+    },
+    {
+      "id": "delivery",
+      "acceptance": "指定環境から同一ファイルを読み戻す",
+      "status": "pending",
+      "evidence": []
+    }
+  ],
+  "artifact": null,
+  "delivery": null
+}

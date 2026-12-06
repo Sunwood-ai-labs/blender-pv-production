@@ -1,0 +1,3 @@
+interface:
+  display_name: "Blender PV制作・QA"
+  short_description: "複数の制作ツールを束ね、版ごとの使用実績と最終映像を検証する"

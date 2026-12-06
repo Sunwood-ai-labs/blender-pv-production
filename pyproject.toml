@@ -1,0 +1,6 @@
+[project]
+name = "blender-pv-production"
+version = "0.1.0"
+description = "Reproducible Blender product PV workflow and Codex meta skill"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3", "pillow>=11,<13"]

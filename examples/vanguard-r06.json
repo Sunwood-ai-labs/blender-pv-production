@@ -1,0 +1,16 @@
+{
+  "revision": "r06",
+  "status": "improved_below_target",
+  "target_score": 8,
+  "published_sha256": "e3f8904f068e67cc2ce064f62b2129fe9a56e1bd4244d8793ecb7ef7e553d8e4",
+  "frames": 600,
+  "fps": 30,
+  "seconds": 20,
+  "width": 1920,
+  "height": 1080,
+  "scores": [
+    {"revision": "r05", "composition": 2.1, "lighting": 1.4, "material": 1.5, "detail": 0.7, "total": 5.7},
+    {"revision": "r06-round-1", "composition": 2.1, "lighting": 1.5, "material": 1.5, "detail": 0.7, "total": 5.8},
+    {"revision": "r06-round-2", "composition": 2.3, "lighting": 1.7, "material": 1.5, "detail": 0.7, "total": 6.2}
+  ]
+}

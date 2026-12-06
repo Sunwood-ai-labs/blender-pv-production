@@ -1,0 +1,14 @@
+.dream-loop/
+.venv/
+__pycache__/
+*.pyc
+build/
+*.blend
+*.blend[0-9]*
+*.stl
+*.mp4
+*.wav
+*.aac
+*.log
+.env
+.env.*
