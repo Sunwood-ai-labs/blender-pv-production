@@ -18,6 +18,8 @@
 
 The stills come from the replayed r06 MP4 whose SHA-256 matches [the delivered video record](examples/vanguard-r06.json). Each was decoded at the listed timestamp and downscaled to 960×540 without cropping before WebP encoding.
 
+The [README banner](.github/assets/readme-banner.webp) uses the same 11.50 s frame with the repository title on a dark background. Its canvas is 1440×520.
+
 | Time | Image | What to inspect |
 | --- | --- | --- |
 | 4.20 s | [Turbine macro](examples/vanguard-r06/turbine-macro.webp) | Inlet and turbine in the 70 mm shot |

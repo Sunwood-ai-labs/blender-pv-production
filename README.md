@@ -1,4 +1,4 @@
-# Blender PV Production
+<h1><img src=".github/assets/readme-banner.webp" alt="Blender PV Production — Vanguard r06 on dark water" width="100%"></h1>
 
 [![QA](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml/badge.svg)](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml)
 
@@ -50,4 +50,4 @@ Copy `skills/blender-pv-production` into your Codex skills directory. The skill 
 
 ## 📄 License and assets
 
-Project code is MIT licensed. Obtain CAD from its [source repository](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES). The repository includes the three r06 sample frames shown above. The source footage, complete render sequence, finished MP4, and internal review captures stay outside Git.
+Project code is MIT licensed. Obtain CAD from its [source repository](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES). The repository includes the README banner and the three r06 sample frames shown above. The source footage, complete render sequence, finished MP4, and internal review captures stay outside Git.

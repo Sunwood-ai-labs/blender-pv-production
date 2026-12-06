@@ -1,4 +1,4 @@
-# Blender製品PV制作
+<h1><img src=".github/assets/readme-banner.webp" alt="Blender製品PV制作 — 水上のバンガード r06" width="100%"></h1>
 
 [![QA](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml/badge.svg)](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml)
 
@@ -50,4 +50,4 @@ uv run --locked python pipeline/preview.py --gpu 4090
 
 ## 📄 ライセンス
 
-制作コードはMITライセンスです。設計データは[製品リポジトリ](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES)から取得します。Gitには上に掲載した作例3枚を収録しています。元の参照動画、全フレーム、完成MP4、内部の検査用キャプチャはGitの管理外です。
+制作コードはMITライセンスです。設計データは[製品リポジトリ](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES)から取得します。Gitにはヘッダー画像と作例3枚を収録しています。元の参照動画、全フレーム、完成MP4、内部の検査用キャプチャはGitの管理外です。
