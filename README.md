@@ -23,20 +23,10 @@ Use Blender 4.5.17 with an NVIDIA CUDA GPU, FFmpeg with libass and libx264 on `P
 
 ```sh
 uv sync --locked
-uv run --locked python pipeline/fetch_cad.py
-blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/assets/bath_boat_mk2.stl --out build/run --gpu 4090 --preview
+uv run --locked python pipeline/preview.py --gpu 4090
 ```
 
-Inspect `build/run/preview` and fix framing or exposure problems before rendering the full sequence. An optional `--start` and `--end` specify a non-overlapping, zero-based half-open interval. Existing full-resolution frames are skipped when resuming. Use a fresh output directory for material, lighting, camera, or other source changes.
-
-```sh
-blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/assets/bath_boat_mk2.stl --out build/run --gpu 4090
-uv run --locked python pipeline/audio.py --out build/run/audio
-uv run --locked python pipeline/finish.py --frames build/run/frames --audio build/run/audio/mix.wav --out build/run/vanguard.mp4
-uv run --locked python pipeline/media.py build/run/vanguard.mp4 --out build/run/review
-```
-
-The last command decodes the MP4 and writes a verification report and contact sheets. Pass `--url` with the exact authorized Tailnet HTTPS MP4 address to verify Range support and a byte-identical readback. Browser playback and visual QA are separate checks.
+Inspect `build/run/preview` and fix framing or exposure problems before rendering the full sequence. [Continue to full render, editing, and verification](https://sunwood-ai-labs.github.io/blender-pv-production/guide.html#assemble-and-verify).
 
 ## 🧰 Install the skill
 

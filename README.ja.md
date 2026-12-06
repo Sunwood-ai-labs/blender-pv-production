@@ -23,20 +23,10 @@ Blender 4.5.17、NVIDIA CUDA GPU、libassとlibx264が使えるFFmpeg、Python 3
 
 ```sh
 uv sync --locked
-uv run --locked python pipeline/fetch_cad.py
-blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/assets/bath_boat_mk2.stl --out build/run --gpu 4090 --preview
+uv run --locked python pipeline/preview.py --gpu 4090
 ```
 
-`build/run/preview` で全カットの照明、露出、構図を確認します。照明やカメラを変えた場合は新しい出力先を使います。同じ設定で中断から再開する場合は完了済みの本番フレームを再利用できます。`--start` と `--end` で範囲を指定するときはフレーム0を起点とし、終了番号は範囲に含めません。
-
-```sh
-blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/assets/bath_boat_mk2.stl --out build/run --gpu 4090
-uv run --locked python pipeline/audio.py --out build/run/audio
-uv run --locked python pipeline/finish.py --frames build/run/frames --audio build/run/audio/mix.wav --out build/run/vanguard.mp4
-uv run --locked python pipeline/media.py build/run/vanguard.mp4 --out build/run/review
-```
-
-最後のコマンドで全編をデコードし、仕様・代表画・動作の比較画像を保存します。共有する場合は承認済みのTailnet HTTPSのMP4 URLを `--url` で指定し、Rangeと同一ハッシュを確認します。映像の見え方とブラウザーでの再生は別途確認します。
+`build/run/preview` で全カットの照明、露出、構図を確認します。 [本番レンダー・編集・検証へ進む](https://sunwood-ai-labs.github.io/blender-pv-production/ja/guide.html#編集して検証する)
 
 ## 🧰 スキルの導入
 

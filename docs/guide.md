@@ -10,15 +10,15 @@ Install Blender 4.5.17, use a CUDA GPU, and have FFmpeg with libass and libx264,
 
 ```sh
 uv sync --locked
-uv run --locked python pipeline/fetch_cad.py
-blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/assets/bath_boat_mk2.stl --out build/run --gpu 4090 --preview
+uv run --locked python pipeline/preview.py --gpu 4090
 ```
 
-Review every shot in `build/run/preview`. After correcting any issues, run the same render command without `--preview`. Use a new output directory after production settings change.
+Review every shot in `build/run/preview`. If Blender is outside `PATH`, pass `--blender` with its full path. Once the preview checks pass, run the full render below. The preview command has already saved the verified CAD in `build/run/assets`. Use a new output directory after production settings change.
 
 ## Assemble and verify
 
 ```sh
+blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/run/assets/bath_boat_mk2.stl --out build/run --gpu 4090
 uv run --locked python pipeline/audio.py --out build/run/audio
 uv run --locked python pipeline/finish.py --frames build/run/frames --audio build/run/audio/mix.wav --out build/run/vanguard.mp4
 uv run --locked python pipeline/media.py build/run/vanguard.mp4 --out build/run/review

@@ -10,15 +10,15 @@ Blender 4.5.17、CUDA GPU、libassとlibx264が使えるFFmpeg、Python 3.11以�
 
 ```sh
 uv sync --locked
-uv run --locked python pipeline/fetch_cad.py
-blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/assets/bath_boat_mk2.stl --out build/run --gpu 4090 --preview
+uv run --locked python pipeline/preview.py --gpu 4090
 ```
 
-`build/run/preview` の全カットを確認し、問題を直したら `--preview` を外して本番をレンダーします。設定を変更した際は出力先を新しくしてください。
+`build/run/preview` の全カットを確認します。BlenderがPATHにない場合は、`--blender` に実行ファイルのパスを指定します。試写に使った検証済みCADは `build/run/assets` に保存されています。照明などの設定を変えた場合は新しい出力先を使います。
 
 ## 編集して検証する
 
 ```sh
+blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad build/run/assets/bath_boat_mk2.stl --out build/run --gpu 4090
 uv run --locked python pipeline/audio.py --out build/run/audio
 uv run --locked python pipeline/finish.py --frames build/run/frames --audio build/run/audio/mix.wav --out build/run/vanguard.mp4
 uv run --locked python pipeline/media.py build/run/vanguard.mp4 --out build/run/review
