@@ -1,6 +1,10 @@
 <h1><img src=".github/assets/readme-banner.webp" alt="Blender製品PV制作 — 水上のバンガード r06" width="100%"></h1>
 
-[![QA](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml/badge.svg)](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml)
+[![QAの実行結果](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml/badge.svg)](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml)
+[![最新リリース](https://img.shields.io/github/v/release/Sunwood-ai-labs/blender-pv-production?display_name=tag&label=Release)](https://github.com/Sunwood-ai-labs/blender-pv-production/releases/latest)
+<br>
+[![Blender 4.5.17で検証済み](https://img.shields.io/badge/Blender-4.5.17-E87D0D?logo=blender&logoColor=white)](docs/ja/guide.md)
+[![MITライセンス](https://img.shields.io/badge/License-MIT-2F855A)](LICENSE)
 
 [English](README.md) · [公開ドキュメント](https://sunwood-ai-labs.github.io/blender-pv-production/ja/) · [バンガードの制作・検証記録](docs/vanguard.md) · [Codexメタスキル](skills/blender-pv-production/SKILL.md)
 

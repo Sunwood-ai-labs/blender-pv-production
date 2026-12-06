@@ -1,6 +1,10 @@
 <h1><img src=".github/assets/readme-banner.webp" alt="Blender PV Production — Vanguard r06 on dark water" width="100%"></h1>
 
-[![QA](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml/badge.svg)](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml)
+[![QA workflow](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml/badge.svg)](https://github.com/Sunwood-ai-labs/blender-pv-production/actions/workflows/qa.yml)
+[![Latest release](https://img.shields.io/github/v/release/Sunwood-ai-labs/blender-pv-production?display_name=tag&label=Release)](https://github.com/Sunwood-ai-labs/blender-pv-production/releases/latest)
+<br>
+[![Tested with Blender 4.5.17](https://img.shields.io/badge/Blender-4.5.17-E87D0D?logo=blender&logoColor=white)](docs/guide.md)
+[![MIT License](https://img.shields.io/badge/License-MIT-2F855A)](LICENSE)
 
 [日本語](README.ja.md) · [Documentation](https://sunwood-ai-labs.github.io/blender-pv-production/) · [Vanguard case study](docs/case.md) · [Codex meta skill](skills/blender-pv-production/SKILL.md)
 
