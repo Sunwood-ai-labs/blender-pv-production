@@ -1,6 +1,6 @@
 # Blender製品PV制作
 
-[English](README.md) · [バンガードの制作・検証記録](docs/vanguard.md) · [Codexメタスキル](skills/blender-pv-production/SKILL.md)
+[English](README.md) · [公開ドキュメント](https://sunwood-ai-labs.github.io/blender-pv-production/ja/) · [バンガードの制作・検証記録](docs/vanguard.md) · [Codexメタスキル](skills/blender-pv-production/SKILL.md)
 
 参照元の指示から20秒の製品PVを制作し、使ったツールと実際に確認した映像を記録します。バンガードの作例には、水面を航走する船体、回転するタービン、ワイヤーからクレイ、完成形へ切り替わるカット、コードで作った音楽が含まれます。
 

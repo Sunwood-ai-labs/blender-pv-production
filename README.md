@@ -1,6 +1,6 @@
 # Blender PV Production
 
-[日本語](README.ja.md) · [Vanguard case study](docs/vanguard.md) · [Codex meta skill](skills/blender-pv-production/SKILL.md)
+[日本語](README.ja.md) · [Documentation](https://sunwood-ai-labs.github.io/blender-pv-production/) · [Vanguard case study](docs/case.md) · [Codex meta skill](skills/blender-pv-production/SKILL.md)
 
 Produce a 20-second product film from a known source brief, keep the production settings auditable, and improve the result through independent visual review. The Vanguard example stages a floating CAD model with a moving turbine, a wire-to-clay-to-beauty sequence, and a generated soundtrack.
 

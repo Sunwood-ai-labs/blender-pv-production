@@ -46,6 +46,7 @@ class WorkflowTests(unittest.TestCase):
 
     def test_document_local_links_resolve(self):
         paths = list(ROOT.glob("README*.md")) + list((ROOT / "docs").glob("*.md"))
+        paths += list((ROOT / "docs/ja").glob("*.md"))
         paths += list((ROOT / "skills/blender-pv-production").rglob("*.md"))
         for path in paths:
             for target in re.findall(r"\]\(([^)]+)\)", path.read_text(encoding="utf-8")):

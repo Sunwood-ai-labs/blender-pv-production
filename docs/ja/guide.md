@@ -1,0 +1,26 @@
+# 製品PVの制作と検証
+
+## スキルを導入する
+
+[公開リポジトリ](https://github.com/Sunwood-ai-labs/blender-pv-production)をクローンし、`skills/blender-pv-production` をCodexのスキルディレクトリにコピーします。改版ごとに制作指示、承認された変更、使用ツールを台帳に記録します。dream-loopを指定したら初回評価と修正後の再評価を完成MP4と結び付けます。
+
+## バンガードの試写を作る
+
+Blender 4.5.17、CUDA GPU、libassとlibx264が使えるFFmpeg、Python 3.11以上、uvを使います。[版を固定したバンガードr00 STL](https://github.com/Sunwood-ai-labs/NEKONEKO-INDUSTRIES/blob/af5e2a2e5218802a871ff64665b84c5b1ca2a1cd/designs/nni-s02-vanguard/r00/exports/bath_boat_mk2.stl)を取得し、`4090` は使用するGPU名に合わせます。
+
+```sh
+uv sync --locked
+blender -b --factory-startup --python-exit-code 1 -P pipeline/render.py -- --cad /path/to/bath_boat_mk2.stl --out build/run --gpu 4090 --preview
+```
+
+`build/run/preview` の全カットを確認し、問題を直したら `--preview` を外して本番をレンダーします。設定を変更した際は出力先を新しくしてください。
+
+## 編集して検証する
+
+```sh
+uv run --locked python pipeline/audio.py --out build/run/audio
+uv run --locked python pipeline/finish.py --frames build/run/frames --audio build/run/audio/mix.wav --out build/run/vanguard.mp4
+uv run --locked python pipeline/media.py build/run/vanguard.mp4 --out build/run/review
+```
+
+コンタクトシートと実際の再生を確認します。デコード検査はMP4の仕様とフレーム間隔を照合します。承認済みのTailnet共有を使うときは、正確なHTTPSのMP4 URLを `--url` に渡すと、Rangeと読み戻したファイルの同一性を確認できます。
