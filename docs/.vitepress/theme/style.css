@@ -25,4 +25,7 @@
 .pv-paths article { border-top: 1px solid var(--vp-c-divider); padding: 17px 0 0; }
 .pv-paths p { margin-bottom: 12px; }
 .pv-paths a { color: var(--vp-c-brand-1); }
-@media (max-width: 760px) { .pv-intro, .pv-paths { grid-template-columns: 1fr; } }
+@media (max-width: 760px) {
+  .pv-intro, .pv-paths { grid-template-columns: 1fr; }
+  .vp-doc div[class*='language-'] pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+}

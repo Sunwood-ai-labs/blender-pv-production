@@ -20,10 +20,14 @@ export default defineConfig({
     },
     ja: {
       label: '日本語', lang: 'ja',
-      themeConfig: { nav: [
-        { text: '使い方', link: '/ja/guide' }, { text: 'バンガードの作例', link: '/ja/case' },
-        { text: 'リリース', link: '/ja/release' },
-      ] },
+      themeConfig: {
+        outline: { label: 'このページの内容' },
+        returnToTopLabel: 'ページの先頭へ',
+        nav: [
+          { text: '使い方', link: '/ja/guide' }, { text: 'バンガードの作例', link: '/ja/case' },
+          { text: 'リリース', link: '/ja/release' },
+        ],
+      },
     },
   },
   srcExclude: ['vanguard.md'],
